@@ -13,7 +13,8 @@ The notebook:
 - Stops when the user enters `quit`, `exit`, or a blank line.
 
 ## Run
-
+Install UV package
+Then use `UV sync`
 Open `MCP_MultiServer.ipynb` in Jupyter or VS Code and run the notebook cells. Configure and connect the MCP servers and agent before running the interactive loop.
 
 Example:
